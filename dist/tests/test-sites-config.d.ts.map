@@ -1,0 +1,1 @@
+{"version":3,"file":"test-sites-config.d.ts","sourceRoot":"","sources":["../../src/tests/test-sites-config.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,cAAc,EAAE,MAAM,UAAU,CAAC;AAE/C,eAAO,MAAM,UAAU,EAAE,cAAc,EA0GtC,CAAC;AAEF,wBAAgB,kBAAkB,CAAC,QAAQ,EAAE,cAAc,CAAC,UAAU,CAAC,GAAG,cAAc,EAAE,CAEzF;AAED,wBAAgB,oBAAoB,CAAC,UAAU,EAAE,cAAc,CAAC,YAAY,CAAC,GAAG,cAAc,EAAE,CAE/F"}
